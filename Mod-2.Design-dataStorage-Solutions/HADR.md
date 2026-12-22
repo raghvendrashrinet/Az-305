@@ -15,6 +15,6 @@
    - `Always On Availability Groups (AG)`
       - multi-region 
    - `Failover Cluster Instance (FCI)`
-      - for single region failure
+      - for single region failure, and also  requires shared storage
    - `Log Shipping`
         - Periodically backs up and restores transaction logs to a standby VM as a simple, low-cost, manual DR option with higher RPO/RTO.
